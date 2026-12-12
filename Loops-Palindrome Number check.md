@@ -31,9 +31,9 @@ else:
     print("The number is not a palindrome")
 ```
 ## Output
+```
 Enter a number: 121
-
 The number is a palindrome
-
+```
 ## Result
 The program reverses the number using a while loop and checks whether it is a palindrome.
