@@ -41,11 +41,14 @@ for n in range(rows):
     print()
 ```
 ## Sample Output
+```
 Enter the number of rows: 5
     1
    1 1
   1 2 1
  1 3 3 1
 1 4 6 4 1
+```
 ## Result
+The program generates and displays Pascal’s Triangle for the number of rows entered by the user.
 
